@@ -36,6 +36,11 @@ yarn-error.log*
 .env.*.local
 .env*
 
+# credentials and secrets
+credentials.json
+*.key
+*.pem
+
 # vercel
 .vercel
 
